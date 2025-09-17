@@ -31,7 +31,7 @@ Effective inventory and sales management are critical in retail sector. This pro
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
-- Multiple csv files located in `/Data/` folder
+- Multiple csv files located in `Data` folder
 - summary table created from ingested data and used for analysis
 
 ---
@@ -40,7 +40,7 @@ Effective inventory and sales management are critical in retail sector. This pro
 - **Python** (pandas, matplotlib,seaborn,scipy,logging)
 - **SQL** (join, common table expression, grouping)
 - **PowerBI** (Dax, interactive dashboard)
-- **version control**Git/GitHub
+- **version control** Git/GitHub
 - **jupyter notebook** for analysis and documentation
 
 ---
@@ -52,14 +52,14 @@ vendor-performance-analysis/
 ├── README.md
 ├── .gitignore
 │
-├── notebooks/ # Jupyter notebooks
+├── notebooks 
 │ └── Vendor_sales_Analysis.ipynb
 │
-├── scripts/ # Python scripts for ingestion and processing
+├── scripts
 │ ├── ingestion_db.py
 │ └── vendor_summary.py
 │
-└── dashboard/ # Power BI dashboard file
+└── dashboard
 └── vendor_performance_dashboard.pbix
 ```
 --- 
@@ -69,7 +69,7 @@ vendor-performance-analysis/
  - Gross Profit <= 0
  - profit margin <= 0
  - sales quantity = 0
-- convert datatype, datect outlier, merge table
+ - convert datatype, datect outlier, merge table
 
 ---
 <h2><a class="anchor" id="exploratory-data-analysis"></a>Exploratory Data Analysis</h2>
