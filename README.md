@@ -16,7 +16,7 @@ _Analyzing vendor purchase, sales, freight data to evalute overall business perf
 
 ---
 <h2><a class="anchor" id="overview"></a>Overview</h2>
-This project analyzes **vendor performance** to generate actionable insights for **purchasing strategies, pricing optimization, and inventory management**. A complete data pipeline was built using SQL for ETL, python for analysis and powerBI for visualization.<br>
+This project analyzes `vendor performance` to generate actionable insights for `purchasing strategies, pricing optimization, and inventory management`. A complete data pipeline was built using SQL for ETL, python for analysis and powerBI for visualization.<br>
 The goal is to enable data-driven decision-making by identifying high-performing vendors, uncovering profit opportunities etc.
 
 ---
