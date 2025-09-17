@@ -40,7 +40,7 @@ Effective inventory and sales management are critical in retail sector. This pro
 - **Python** (pandas, matplotlib,seaborn,scipy,logging)
 - **SQL** (join, common table expression, grouping)
 - **PowerBI** (Dax, interactive dashboard)
-- **version control:**Git/GitHub
+- **version control**Git/GitHub
 - **jupyter notebook** for analysis and documentation
 
 ---
